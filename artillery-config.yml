@@ -1,0 +1,31 @@
+config:
+  target: http://localhost:3000
+  phases:
+    - duration: 60
+      arrivalRate: 5
+      name: "Ramp Up Phase"
+    - duration: 120
+      arrivalRate: 20
+      name: "Sustained Stress Phase"
+    - duration: 30
+      arrivalRate: 50
+      name: "Peak Burst Phase"
+  plugins:
+    expect: {}
+scenarios:
+  - name: "Standard Dashboard Read Volume"
+    flow:
+      - get:
+          url: "/api/tasks"
+          expect:
+            - statusCode: [200, 401] # Depending on auth mocking logic 
+      - get:
+          url: "/api/contacts"
+      - get:
+          url: "/api/deals/summary"
+      - post:
+          url: "/api/tasks"
+          json:
+            title: "Load test task generated"
+            priority: "low"
+            status: "todo"

@@ -1,0 +1,340 @@
+﻿app/(dashboard)/settings/email/rules/page.tsx(35,72): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "email_rules", never, "POST">', gave the following error.
+    Argument of type '{ user_id: string; name: string; condition_type: string; condition_value: string; action_type: string; action_config: any; is_active: boolean; priority: number; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "email_rules", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/(dashboard)/settings/security/page.tsx(41,31): error TS2339: Property 'is_enabled' does not exist on type 'never'.
+app/(dashboard)/settings/webhooks/page.tsx(63,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/(dashboard)/tasks/page.tsx(203,5): error TS2304: Cannot find name 'useEffect'.
+app/(dashboard)/tasks/page.tsx(375,20): error TS2345: Argument of type '{ id: string; user_id?: string | undefined; project_id?: string | null | undefined; title?: string | undefined; description?: string | null | undefined; status?: TaskStatus | undefined; ... 14 more ...; subtasks?: Task[] | undefined; }' is not assignable to parameter of type '{ payload: any; id?: string | undefined; }'.
+  Property 'payload' is missing in type '{ id: string; user_id?: string | undefined; project_id?: string | null | undefined; title?: string | undefined; description?: string | null | undefined; status?: TaskStatus | undefined; ... 14 more ...; subtasks?: Task[] | undefined; }' but required in type '{ payload: any; id?: string | undefined; }'.
+app/(dashboard)/tasks/page.tsx(385,20): error TS2345: Argument of type 'string' is not assignable to parameter of type '{ payload: any; id?: string | undefined; }'.
+app/(dashboard)/tasks/page.tsx(392,24): error TS18046: 'displayTasks' is of type 'unknown'.
+app/(dashboard)/tasks/page.tsx(392,44): error TS7006: Parameter 't' implicitly has an 'any' type.
+app/(dashboard)/tasks/page.tsx(454,30): error TS18046: 'displayTasks' is of type 'unknown'.
+app/(dashboard)/tasks/page.tsx(510,34): error TS18046: 'displayTasks' is of type 'unknown'.
+app/(dashboard)/tasks/page.tsx(510,51): error TS7006: Parameter 'task' implicitly has an 'any' type.
+app/(dashboard)/tasks/page.tsx(514,30): error TS18046: 'displayTasks' is of type 'unknown'.
+app/api/auth/2fa/setup/route.ts(3,26): error TS2307: Cannot find module 'otpauth' or its corresponding type declarations.
+app/api/auth/2fa/setup/route.ts(28,14): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ ...; }, ... 5 more ..., "POST">', gave the following error.
+    Argument of type '{ user_id: string; secret_key: any; is_enabled: boolean; updated_at: string; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/auth/2fa/verify/route.ts(3,26): error TS2307: Cannot find module 'otpauth' or its corresponding type declarations.
+app/api/auth/2fa/verify/route.ts(28,55): error TS2339: Property 'secret_key' does not exist on type 'never'.
+app/api/auth/2fa/verify/route.ts(44,21): error TS2345: Argument of type '{ is_enabled: boolean; backup_codes: string[]; updated_at: string; }' is not assignable to parameter of type 'never'.
+app/api/auth/google/callback/route.ts(71,14): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ ...; }, ... 5 more ..., "POST">', gave the following error.
+    Argument of type '{ user_id: any; provider: string; email_address: string; access_token: string | null | undefined; refresh_token: string | null; token_expires_at: string | null; history_id: string | null; is_active: boolean; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/business-profile/route.ts(26,13): error TS2322: Type '{ business_name: string; owner_name: string; email: string | undefined; invoice_prefix: string; invoice_next_number: number; default_payment_terms: number; default_currency: string; default_tax_rate: number; }' is not assignable to type 'null'.
+app/api/currency/rates/route.ts(43,21): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ ...; }, ... 5 more ..., "POST">', gave the following error.
+    Argument of type '{ from_currency: any; to_currency: string; rate: number; fetched_at: string; }[]' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Argument of type '{ from_currency: any; to_currency: string; rate: number; fetched_at: string; }[]' is not assignable to parameter of type 'never[]'.
+      Type '{ from_currency: any; to_currency: string; rate: number; fetched_at: string; }' is not assignable to type 'never'.
+app/api/deals/[id]/portal/route.ts(12,51): error TS2339: Property 'auth' does not exist on type 'Promise<SupabaseClient<Database, "public", "public", never, { PostgrestVersion: "12"; }>>'.
+app/api/deals/[id]/portal/route.ts(17,14): error TS2339: Property 'from' does not exist on type 'Promise<SupabaseClient<Database, "public", "public", never, { PostgrestVersion: "12"; }>>'.
+app/api/deals/[id]/portal/route.ts(19,35): error TS2339: Property 'id' does not exist on type 'Promise<{ id: string; }>'.
+app/api/deals/[id]/portal/route.ts(25,14): error TS2339: Property 'from' does not exist on type 'Promise<SupabaseClient<Database, "public", "public", never, { PostgrestVersion: "12"; }>>'.
+app/api/deals/[id]/portal/route.ts(27,35): error TS2339: Property 'id' does not exist on type 'Promise<{ id: string; }>'.
+app/api/deals/[id]/portal/route.ts(32,14): error TS2339: Property 'from' does not exist on type 'Promise<SupabaseClient<Database, "public", "public", never, { PostgrestVersion: "12"; }>>'.
+app/api/deals/[id]/portal/route.ts(34,35): error TS2339: Property 'id' does not exist on type 'Promise<{ id: string; }>'.
+app/api/deals/[id]/portal/route.ts(39,14): error TS2339: Property 'from' does not exist on type 'Promise<SupabaseClient<Database, "public", "public", never, { PostgrestVersion: "12"; }>>'.
+app/api/deals/[id]/portal/route.ts(41,35): error TS2339: Property 'id' does not exist on type 'Promise<{ id: string; }>'.
+app/api/deals/[id]/portal/route.ts(46,14): error TS2339: Property 'from' does not exist on type 'Promise<SupabaseClient<Database, "public", "public", never, { PostgrestVersion: "12"; }>>'.
+app/api/deals/[id]/portal/route.ts(48,30): error TS2339: Property 'id' does not exist on type 'Promise<{ id: string; }>'.
+app/api/deals/[id]/portal/route.ts(80,18): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "client_portal_access", never, "POST">', gave the following error.
+    Argument of type '{ deal_id: string; user_id: string; contact_id: any; access_token: string; status: string; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "client_portal_access", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'deal_id' does not exist in type 'never[]'.
+app/api/deals/[id]/portal/route.ts(96,25): error TS2345: Argument of type '{ status: string; }' is not assignable to parameter of type 'never'.
+app/api/deals/[id]/portal/route.ts(114,25): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/deals/[id]/portal/route.ts(141,25): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/deals/[id]/portal/route.ts(151,41): error TS2339: Property 'user_name' does not exist on type 'never'.
+app/api/deals/[id]/portal/route.ts(153,70): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "client_messages", never, "POST">', gave the following error.
+    Argument of type '{ deal_id: string; sender_type: string; sender_name: any; content: any; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "client_messages", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'deal_id' does not exist in type 'never[]'.
+app/api/email/create-from-email/route.ts(29,46): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/email/create-from-email/route.ts(36,18): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "tasks", never, "POST">', gave the following error.
+    Argument of type '{ user_id: string; title: string; description: string | null; status: string; priority: string; due_date: string; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "tasks", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/email/create-from-email/route.ts(54,18): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "notes", never, "POST">', gave the following error.
+    Argument of type '{ user_id: string; title: string; content: string; contact_id: any; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "notes", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/email/send/route.ts(28,37): error TS2339: Property 'campaign' does not exist on type 'never'.
+app/api/email/send/route.ts(33,39): error TS2339: Property 'api_key' does not exist on type 'never'.
+app/api/email/send/route.ts(37,59): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/email/send/route.ts(43,31): error TS2339: Property 'from_email' does not exist on type 'never'.
+app/api/email/send/route.ts(43,54): error TS2339: Property 'from_name' does not exist on type 'never'.
+app/api/email/send/route.ts(43,75): error TS2339: Property 'from_email' does not exist on type 'never'.
+app/api/email/send/route.ts(44,27): error TS2339: Property 'to_email' does not exist on type 'never'.
+app/api/email/send/route.ts(45,31): error TS2339: Property 'subject' does not exist on type 'never'.
+app/api/email/send/route.ts(46,28): error TS2339: Property 'personalized_body' does not exist on type 'never'.
+app/api/email/send/route.ts(46,54): error TS2339: Property 'body_html' does not exist on type 'never'.
+app/api/email/send/route.ts(47,28): error TS2339: Property 'personalized_body' does not exist on type 'never'.
+app/api/email/send/route.ts(50,55): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/email/send/route.ts(83,38): error TS2339: Property 'access_token' does not exist on type 'never'.
+app/api/email/send/route.ts(84,39): error TS2339: Property 'refresh_token' does not exist on type 'never'.
+app/api/email/send/route.ts(85,37): error TS2339: Property 'token_expires_at' does not exist on type 'never'.
+app/api/email/send/route.ts(85,76): error TS2339: Property 'token_expires_at' does not exist on type 'never'.
+app/api/email/send/route.ts(102,61): error TS18049: 'h.name' is possibly 'null' or 'undefined'.
+app/api/email/send/route.ts(132,18): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ ...; }, ... 5 more ..., "POST">', gave the following error.
+    Argument of type '{ user_id: string; connection_id: any; thread_id: string; subject: any; contact_id: any; deal_id: any; last_message_at: string; snippet: any; is_unread: boolean; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/email/send/route.ts(134,47): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/email/sync/route.ts(24,53): error TS2339: Property 'access_token' does not exist on type 'never'.
+app/api/email/sync/route.ts(34,38): error TS2339: Property 'access_token' does not exist on type 'never'.
+app/api/email/sync/route.ts(35,39): error TS2339: Property 'refresh_token' does not exist on type 'never'.
+app/api/email/sync/route.ts(36,37): error TS2339: Property 'token_expires_at' does not exist on type 'never'.
+app/api/email/sync/route.ts(36,76): error TS2339: Property 'token_expires_at' does not exist on type 'never'.
+app/api/email/sync/route.ts(49,25): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/email/sync/route.ts(50,38): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/email/sync/route.ts(77,65): error TS2339: Property 'email' does not exist on type 'never'.
+app/api/email/sync/route.ts(77,89): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/email/sync/route.ts(122,22): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ ...; }, ... 5 more ..., "POST">', gave the following error.
+    Argument of type '{ user_id: any; connection_id: any; thread_id: string; subject: string; contact_id: any; last_message_at: string; snippet: string | null | undefined; is_unread: boolean; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/email/sync/route.ts(124,51): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/email/sync/route.ts(146,21): error TS2345: Argument of type '{ history_id: string | undefined; }' is not assignable to parameter of type 'never'.
+app/api/email/sync/route.ts(147,34): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/email/threads/[threadId]/messages/route.ts(111,51): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/files/[id]/route.ts(57,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/files/receipt/scan/route.ts(122,14): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "files", never, "POST">', gave the following error.
+    Argument of type '{ user_id: string; bucket: string; storage_path: string; file_name: string; file_type: string; file_size: number; is_receipt: boolean; ocr_merchant: any; ocr_amount: any; ocr_date: any; ocr_category: any; ocr_confidence: any; ocr_raw_text: string; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "files", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/files/receipt/scan/route.ts(146,33): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/files/upload/route.ts(37,14): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "files", never, "POST">', gave the following error.
+    Argument of type '{ user_id: string; bucket: string; storage_path: string; file_name: string; file_type: string; file_size: number; linked_module: string | null; linked_id: string | null; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "files", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/finances/bank-accounts/[id]/route.ts(17,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/finances/bank-accounts/route.ts(38,14): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "bank_accounts", never, "POST">', gave the following error.
+    Argument of type '{ user_id: string; name: any; institution_name: any; account_type: any; mask: any; current_balance: any; currency: any; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "bank_accounts", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/finances/transactions/[id]/route.ts(21,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/invoices/[id]/payment/route.ts(36,14): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "invoice_payments", never, "POST">', gave the following error.
+    Argument of type '{ invoice_id: string; amount: any; payment_date: any; payment_method: any; reference: any; notes: any; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "invoice_payments", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'invoice_id' does not exist in type 'never[]'.
+app/api/invoices/[id]/payment/route.ts(48,46): error TS2339: Property 'amount_paid' does not exist on type 'never'.
+app/api/invoices/[id]/payment/route.ts(49,57): error TS2339: Property 'total' does not exist on type 'never'.
+app/api/invoices/[id]/payment/route.ts(50,33): error TS2339: Property 'status' does not exist on type 'never'.
+app/api/invoices/[id]/payment/route.ts(61,21): error TS2345: Argument of type '{ amount_paid: number; amount_due: number; status: any; paid_at: any; updated_at: string; }' is not assignable to parameter of type 'never'.
+app/api/invoices/[id]/payment/route.ts(65,84): error TS2339: Property 'paid_at' does not exist on type 'never'.
+app/api/invoices/[id]/payment/route.ts(68,31): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/invoices/[id]/payment/route.ts(75,45): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "expenses", never, "POST">', gave the following error.
+    Argument of type '{ user_id: string; title: string; amount: number; category: string; mode: string; date: any; invoice_id: any; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "expenses", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/invoices/[id]/payment/route.ts(77,44): error TS2339: Property 'invoice_number' does not exist on type 'never'.
+app/api/invoices/[id]/payment/route.ts(82,37): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/invoices/[id]/payment/route.ts(86,25): error TS2339: Property 'deal_id' does not exist on type 'never'.
+app/api/invoices/[id]/payment/route.ts(87,53): error TS2345: Argument of type '{ stage: string; actual_close_date: string; updated_at: string; }' is not assignable to parameter of type 'never'.
+app/api/invoices/[id]/payment/route.ts(91,37): error TS2339: Property 'deal_id' does not exist on type 'never'.
+app/api/invoices/[id]/pdf/route.ts(34,31): error TS2339: Property 'business_profile' does not exist on type 'never'.
+app/api/invoices/[id]/pdf/route.ts(42,48): error TS2345: Argument of type 'FunctionComponentElement<InvoiceProps>' is not assignable to parameter of type 'ReactElement<DocumentProps, string | JSXElementConstructor<any>>'.
+  Types of property 'props' are incompatible.
+    Type 'InvoiceProps' has no properties in common with type 'DocumentProps'.
+app/api/invoices/[id]/pdf/route.ts(47,73): error TS2339: Property 'invoice_number' does not exist on type 'never'.
+app/api/invoices/[id]/route.ts(61,24): error TS2339: Property 'status' does not exist on type 'never'.
+app/api/invoices/[id]/route.ts(61,57): error TS2339: Property 'status' does not exist on type 'never'.
+app/api/invoices/[id]/route.ts(61,92): error TS2339: Property 'status' does not exist on type 'never'.
+app/api/invoices/[id]/route.ts(72,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/invoices/[id]/route.ts(114,21): error TS2345: Argument of type '{ status: string; updated_at: string; }' is not assignable to parameter of type 'never'.
+app/api/invoices/[id]/send/route.ts(43,52): error TS2345: Argument of type '{ status: any; sent_at: string; }' is not assignable to parameter of type 'never'.
+app/api/invoices/[id]/send/route.ts(44,33): error TS2339: Property 'status' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(44,71): error TS2339: Property 'status' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(46,33): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(50,31): error TS2339: Property 'business_profile' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(62,52): error TS2345: Argument of type 'FunctionComponentElement<InvoiceProps>' is not assignable to parameter of type 'ReactElement<DocumentProps, string | JSXElementConstructor<any>>'.
+  Types of property 'props' are incompatible.
+    Type 'InvoiceProps' has no properties in common with type 'DocumentProps'.
+app/api/invoices/[id]/send/route.ts(64,46): error TS2339: Property 'invoice_number' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(69,109): error TS2339: Property 'public_token' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(75,33): error TS2339: Property 'contact' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(79,95): error TS2339: Property 'invoice_number' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(80,92): error TS2339: Property 'amount_due' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(81,80): error TS2339: Property 'due_date' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(97,32): error TS2339: Property 'contact' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(98,52): error TS2339: Property 'invoice_number' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(109,48): error TS2345: Argument of type '{ status: any; sent_at: string; updated_at: string; }' is not assignable to parameter of type 'never'.
+app/api/invoices/[id]/send/route.ts(110,29): error TS2339: Property 'status' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(110,67): error TS2339: Property 'status' does not exist on type 'never'.
+app/api/invoices/[id]/send/route.ts(113,29): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(6,5): error TS2322: Type '"2024-12-18.acacia"' is not assignable to type '"2026-01-28.clover"'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(30,21): error TS2339: Property 'status' does not exist on type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(34,21): error TS2339: Property 'amount_due' does not exist on type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(44,43): error TS2339: Property 'currency' does not exist on type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(46,54): error TS2339: Property 'invoice_number' does not exist on type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(48,57): error TS2339: Property 'amount_due' does not exist on type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(54,80): error TS2339: Property 'public_token' does not exist on type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(55,79): error TS2339: Property 'public_token' does not exist on type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(57,37): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(58,34): error TS2339: Property 'user_id' does not exist on type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(64,52): error TS2345: Argument of type '{ stripe_payment_link_url: string; }' is not assignable to parameter of type 'never'.
+app/api/invoices/[id]/stripe/create-payment-link/route.ts(66,33): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/invoices/route.ts(40,21): error TS2339: Property 'due_date' does not exist on type 'never'.
+app/api/invoices/route.ts(40,37): error TS2339: Property 'due_date' does not exist on type 'never'.
+app/api/invoices/route.ts(40,93): error TS2339: Property 'status' does not exist on type 'never'.
+app/api/invoices/route.ts(41,26): error TS2698: Spread types may only be created from object types.
+app/api/invoices/route.ts(68,102): error TS2345: Argument of type '{ p_user_id: string; }' is not assignable to parameter of type 'undefined'.
+app/api/invoices/route.ts(83,13): error TS7034: Variable 'createdLineItems' implicitly has type 'any[]' in some locations where its type cannot be determined.
+app/api/invoices/route.ts(87,37): error TS2339: Property 'id' does not exist on type 'never'.
+app/api/invoices/route.ts(99,36): error TS2698: Spread types may only be created from object types.
+app/api/invoices/route.ts(99,60): error TS7005: Variable 'createdLineItems' implicitly has an 'any[]' type.
+app/api/notifications/subscribe/route.ts(33,14): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ ...; }, ... 5 more ..., "POST">', gave the following error.
+    Argument of type '{ user_id: string; endpoint: any; p256dh: any; auth: any; user_agent: string; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/proposals/[id]/pdf/route.ts(33,32): error TS2339: Property 'user_id' does not exist on type 'never'.
+app/api/proposals/[id]/pdf/route.ts(47,110): error TS2339: Property 'user_id' does not exist on type 'never'.
+app/api/proposals/[id]/pdf/route.ts(49,48): error TS2345: Argument of type 'CElement<{ proposal: never; profile: null; }, Component<{ proposal: never; profile: null; }, any, any>>' is not assignable to parameter of type 'ReactElement<DocumentProps, string | JSXElementConstructor<any>>'.
+  Types of property 'props' are incompatible.
+    Type '{ proposal: never; profile: null; }' has no properties in common with type 'DocumentProps'.
+app/api/proposals/[id]/pdf/route.ts(54,75): error TS2339: Property 'title' does not exist on type 'never'.
+app/api/proposals/[id]/route.ts(50,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/proposals/[id]/send/route.ts(44,25): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/proposals/[id]/send/route.ts(54,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/proposals/public/[token]/decline/route.ts(29,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/proposals/public/[token]/route.ts(28,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/proposals/public/[token]/sign/route.ts(37,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/proposals/route.ts(53,14): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "proposals", never, "POST">', gave the following error.
+    Argument of type '{ user_id: string; title: any; type: any; deal_id: any; contact_id: any; content: any; total_value: any; currency: any; valid_until: any; status: string; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "proposals", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+app/api/public/invoices/[token]/route.ts(32,25): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/webhooks/stripe/route.ts(6,5): error TS2322: Type '"2024-12-18.acacia"' is not assignable to type '"2026-01-28.clover"'.
+app/api/workspace/invite/[token]/accept/route.ts(46,21): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+app/api/workspace/invite/route.ts(43,33): error TS18047: 'workspace' is possibly 'null'.
+app/api/workspace/invite/route.ts(73,38): error TS2339: Property 'id' does not exist on type 'never'.
+app/portal/[token]/approve/[deliverable_id]/route.ts(17,14): error TS2339: Property 'select' does not exist on type 'SupabaseClient<Database, "public", "public", never, { PostgrestVersion: "12"; }>'.
+app/portal/[token]/approve/[deliverable_id]/route.ts(44,21): error TS2345: Argument of type '{ status: string; }' is not assignable to parameter of type 'never'.
+app/portal/[token]/approve/[deliverable_id]/route.ts(45,35): error TS2339: Property 'id' does not exist on type 'never'.
+app/portal/[token]/approve/[deliverable_id]/route.ts(64,62): error TS2339: Property 'title' does not exist on type 'never'.
+app/portal/[token]/approve/[deliverable_id]/route.ts(65,46): error TS2322: Type '"openclaw"' is not assignable to type 'NotificationChannel'.
+app/portal/[token]/message/route.ts(31,20): error TS2339: Property 'expires_at' does not exist on type 'never'.
+app/portal/[token]/message/route.ts(31,50): error TS2339: Property 'expires_at' does not exist on type 'never'.
+app/portal/[token]/message/route.ts(35,46): error TS2339: Property 'contacts' does not exist on type 'never'.
+app/portal/[token]/message/route.ts(35,65): error TS2339: Property 'contacts' does not exist on type 'never'.
+app/portal/[token]/message/route.ts(35,86): error TS2339: Property 'contacts' does not exist on type 'never'.
+app/portal/[token]/message/route.ts(41,14): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "client_messages", never, "POST">', gave the following error.
+    Argument of type '{ deal_id: any; sender_type: string; sender_name: string; content: any; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "client_messages", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'deal_id' does not exist in type 'never[]'.
+app/portal/[token]/message/route.ts(42,33): error TS2339: Property 'deal_id' does not exist on type 'never'.
+app/portal/[token]/message/route.ts(56,33): error TS2339: Property 'user_id' does not exist on type 'never'.
+app/portal/[token]/message/route.ts(59,46): error TS2322: Type '"openclaw"' is not assignable to type 'NotificationChannel'.
+app/portal/[token]/page.tsx(5,26): error TS2305: Module '"@/lib/utils"' has no exported member 'formatDate'.
+app/portal/[token]/page.tsx(33,43): error TS2339: Property 'deals' does not exist on type 'never'.
+app/portal/[token]/page.tsx(33,60): error TS2339: Property 'contacts' does not exist on type 'never'.
+app/portal/[token]/page.tsx(38,16): error TS2339: Property 'expires_at' does not exist on type 'never'.
+app/portal/[token]/page.tsx(38,46): error TS2339: Property 'expires_at' does not exist on type 'never'.
+app/portal/[token]/page.tsx(51,17): error TS2345: Argument of type '{ last_accessed_at: string; }' is not assignable to parameter of type 'never'.
+app/portal/[token]/page.tsx(52,26): error TS2339: Property 'id' does not exist on type 'never'.
+app/portal/[token]/page.tsx(56,27): error TS2339: Property 'deal_id' does not exist on type 'never'.
+app/portal/[token]/page.tsx(57,27): error TS2339: Property 'user_id' does not exist on type 'never'.
+app/portal/[token]/page.tsx(73,35): error TS2339: Property 'business_name' does not exist on type 'never'.
+app/portal/[token]/page.tsx(74,39): error TS2339: Property 'deals' does not exist on type 'never'.
+app/portal/[token]/page.tsx(74,55): error TS2339: Property 'deals' does not exist on type 'never'.
+app/portal/[token]/page.tsx(74,73): error TS2339: Property 'deals' does not exist on type 'never'.
+app/portal/[token]/page.tsx(75,42): error TS2339: Property 'contacts' does not exist on type 'never'.
+app/portal/[token]/page.tsx(75,61): error TS2339: Property 'contacts' does not exist on type 'never'.
+app/portal/[token]/page.tsx(75,82): error TS2339: Property 'contacts' does not exist on type 'never'.
+app/portal/[token]/page.tsx(79,46): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(95,37): error TS2339: Property 'brand_primary_color' does not exist on type 'never'.
+app/portal/[token]/page.tsx(96,39): error TS2339: Property 'brand_secondary_color' does not exist on type 'never'.
+app/portal/[token]/page.tsx(97,30): error TS2339: Property 'brand_font' does not exist on type 'never'.
+app/portal/[token]/page.tsx(98,22): error TS2339: Property 'brand_font' does not exist on type 'never'.
+app/portal/[token]/page.tsx(107,35): error TS2339: Property 'logo_url' does not exist on type 'never'.
+app/portal/[token]/page.tsx(108,47): error TS2339: Property 'logo_url' does not exist on type 'never'.
+app/portal/[token]/page.tsx(165,54): error TS2339: Property 'id' does not exist on type 'never'.
+app/portal/[token]/page.tsx(166,265): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(167,53): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(169,56): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(177,92): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(177,158): error TS2339: Property 'title' does not exist on type 'never'.
+app/portal/[token]/page.tsx(178,119): error TS2339: Property 'due_date' does not exist on type 'never'.
+app/portal/[token]/page.tsx(180,53): error TS2339: Property 'description' does not exist on type 'never'.
+app/portal/[token]/page.tsx(180,123): error TS2339: Property 'description' does not exist on type 'never'.
+app/portal/[token]/page.tsx(182,57): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(183,57): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(184,57): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(203,55): error TS2339: Property 'id' does not exist on type 'never'.
+app/portal/[token]/page.tsx(206,58): error TS2339: Property 'type' does not exist on type 'never'.
+app/portal/[token]/page.tsx(209,109): error TS2339: Property 'title' does not exist on type 'never'.
+app/portal/[token]/page.tsx(210,58): error TS2339: Property 'description' does not exist on type 'never'.
+app/portal/[token]/page.tsx(210,122): error TS2339: Property 'description' does not exist on type 'never'.
+app/portal/[token]/page.tsx(215,54): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(218,105): error TS2339: Property 'id' does not exist on type 'never'.
+app/portal/[token]/page.tsx(218,142): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(222,54): error TS2339: Property 'type' does not exist on type 'never'.
+app/portal/[token]/page.tsx(222,77): error TS2339: Property 'file_url' does not exist on type 'never'.
+app/portal/[token]/page.tsx(223,66): error TS2339: Property 'file_url' does not exist on type 'never'.
+app/portal/[token]/page.tsx(226,57): error TS2339: Property 'link_url' does not exist on type 'never'.
+app/portal/[token]/page.tsx(227,66): error TS2339: Property 'link_url' does not exist on type 'never'.
+app/portal/[token]/page.tsx(254,55): error TS2339: Property 'id' does not exist on type 'never'.
+app/portal/[token]/page.tsx(256,104): error TS2339: Property 'invoice_number' does not exist on type 'never'.
+app/portal/[token]/page.tsx(257,133): error TS2339: Property 'amount_due' does not exist on type 'never'.
+app/portal/[token]/page.tsx(257,151): error TS2339: Property 'total_amount' does not exist on type 'never'.
+app/portal/[token]/page.tsx(260,140): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(261,57): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(263,58): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(265,54): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(265,79): error TS2339: Property 'stripe_payment_link_url' does not exist on type 'never'.
+app/portal/[token]/page.tsx(266,66): error TS2339: Property 'stripe_payment_link_url' does not exist on type 'never'.
+app/portal/[token]/page.tsx(269,57): error TS2339: Property 'status' does not exist on type 'never'.
+app/portal/[token]/page.tsx(270,111): error TS2339: Property 'due_date' does not exist on type 'never'.
+app/portal/[token]/page.tsx(285,43): error TS2339: Property 'support_email' does not exist on type 'never'.
+app/portal/[token]/page.tsx(285,105): error TS2339: Property 'support_email' does not exist on type 'never'.
+app/portal/[token]/page.tsx(286,43): error TS2339: Property 'phone' does not exist on type 'never'.
+app/portal/[token]/page.tsx(286,87): error TS2339: Property 'phone' does not exist on type 'never'.
+app/portal/[token]/page.tsx(295,28): error TS2339: Property 'remove_apex_branding' does not exist on type 'never'.
+components/emails/InvoiceEmail.tsx(1,10): error TS2305: Module '"@react-pdf/renderer"' has no exported member 'Body'.
+components/emails/InvoiceEmail.tsx(1,16): error TS2305: Module '"@react-pdf/renderer"' has no exported member 'Container'.
+components/emails/InvoiceEmail.tsx(1,27): error TS2305: Module '"@react-pdf/renderer"' has no exported member 'Head'.
+components/emails/InvoiceEmail.tsx(1,33): error TS2305: Module '"@react-pdf/renderer"' has no exported member 'Heading'.
+components/emails/InvoiceEmail.tsx(1,42): error TS2305: Module '"@react-pdf/renderer"' has no exported member 'Html'.
+components/emails/InvoiceEmail.tsx(1,54): error TS2305: Module '"@react-pdf/renderer"' has no exported member 'Preview'.
+components/emails/InvoiceEmail.tsx(1,63): error TS2305: Module '"@react-pdf/renderer"' has no exported member 'Section'.
+components/emails/InvoiceEmail.tsx(1,78): error TS2305: Module '"@react-pdf/renderer"' has no exported member 'Button'.
+components/emails/InvoiceEmail.tsx(1,86): error TS2305: Module '"@react-pdf/renderer"' has no exported member 'Hr'.
+components/settings/NotificationSettings.tsx(49,18): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ ...; }, ... 5 more ..., "POST">', gave the following error.
+    Argument of type '{ [x: string]: string | boolean; user_id: string; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { onConflict?: string | undefined; ignoreDuplicates?: boolean | undefined; count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<...>', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+lib/audit/log.ts(23,43): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "planned" | "exact" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "audit_logs", never, "POST">', gave the following error.
+    Argument of type '{ user_id: string; action: "DELETE" | "CREATE" | "UPDATE" | "LOGIN" | "EXPORT" | "SETTINGS_CHANGE"; table_name: string | undefined; record_id: string | undefined; old_data: any; new_data: any; ip_address: string | undefined; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "planned" | "exact" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "audit_logs", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'user_id' does not exist in type 'never[]'.
+lib/mobile/biometrics.ts(9,47): error TS2339: Property 'checkBiometry' does not exist on type 'BiometricAuthWeb'.
+lib/mobile/biometrics.ts(12,52): error TS2339: Property 'authenticate' does not exist on type 'BiometricAuthWeb'.
+lib/offline/sync-queue.ts(97,65): error TS2339: Property 'updated_at' does not exist on type 'never'.
+lib/offline/sync-queue.ts(119,92): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+next.config.ts(7,3): error TS2353: Object literal may only specify known properties, and 'eslint' does not exist in type 'NextConfig'.

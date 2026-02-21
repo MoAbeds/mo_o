@@ -1,0 +1,132 @@
+﻿node.exe : 
+Initialising login 
+role...
+At C:\Program Files\nod
+ejs\npx.ps1:28 char:12
++   $input | & 
+$NODE_EXE $NPX_CLI_JS 
+$args
++            ~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Initialising    
+ login role...:Stri    
+ng) [], RemoteExce    
+ption
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Connecting to remote 
+database...
+Do you want to push 
+these migrations to 
+the remote database?
+ ΓÇó 20260220133000_017
+_bank_imports.sql
+ ΓÇó 20260220143000_018
+_notifications.sql
+ ΓÇó 20260220150000_019
+_search.sql
+ ΓÇó 20260220160000_020
+_client_portal.sql
+ ΓÇó 20260220170000_021
+_files.sql
+ ΓÇó 20260220180000_022
+_proposals.sql
+ ΓÇó 20260220183300_023
+_gmail.sql
+ ΓÇó 20260220190000_024
+_teams.sql
+ ΓÇó 20260220190000_028
+_globalization.sql
+ ΓÇó 20260220200000_025
+_forecasting.sql
+ ΓÇó 20260220200000_029
+_focus_strategy.sql
+ ΓÇó 20260220210000_026
+_deliverability.sql
+ ΓÇó 20260220220000_027
+_security.sql
+ ΓÇó 20260220220000_030
+_api_webhooks.sql
+
+ [Y/n] y
+Applying migration 2026
+0220133000_017_bank_imp
+orts.sql...
+ERROR: relation 
+"public.users" does 
+not exist (SQLSTATE 
+42P01) 
+At statement: 0        
+                       
+                 
+-- Migration 017: Bank 
+Imports & Categories   
+                 
+-- Creates tables for 
+bank connections and 
+raw transactions.   
+                       
+                       
+                 
+-- Bank Accounts Table 
+                       
+                 
+CREATE TABLE IF NOT 
+EXISTS 
+public.bank_accounts ( 
+             
+    id UUID PRIMARY 
+KEY DEFAULT 
+gen_random_uuid(),     
+        
+    user_id UUID 
+REFERENCES 
+public.users(id) ON 
+DELETE CASCADE,
+    name TEXT NOT 
+NULL,                  
+                      
+    institution_name 
+TEXT,                  
+                   
+    account_type TEXT, 
+                       
+                 
+    mask TEXT,         
+                       
+                 
+    current_balance 
+NUMERIC,               
+                    
+    currency TEXT 
+DEFAULT 'USD',         
+                      
+    plaid_item_id 
+TEXT,                  
+                      
+    plaid_access_token 
+TEXT,                  
+                 
+    last_synced_at 
+TIMESTAMP WITH TIME 
+ZONE,                  
+ 
+    created_at 
+TIMESTAMP WITH TIME 
+ZONE DEFAULT NOW(),    
+     
+    updated_at 
+TIMESTAMP WITH TIME 
+ZONE DEFAULT NOW()     
+     
+)                      
+                       
+                 
+Try rerunning the 
+command with --debug 
+to troubleshoot the 
+error.

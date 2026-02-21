@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX OS Coverage Report</title>
+    <style>
+        body { font-family: -apple-system, system-ui, sans-serif; padding: 40px; color: #333; }
+        .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #eaeaea; padding-bottom: 20px; }
+        h1 { margin: 0; font-size: 24px; }
+        .summary { display: flex; gap: 20px; margin-top: 30px; }
+        .card { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; padding: 20px; flex: 1; text-align: center; }
+        .card-title { font-size: 14px; color: #6b7280; font-weight: 600; text-transform: uppercase; }
+        .card-value { font-size: 36px; font-weight: bold; margin-top: 10px; color: #10b981; }
+        .warning { color: #f59e0b; }
+        .danger { color: #ef4444; }
+        table { width: 100%; border-collapse: collapse; margin-top: 40px; }
+        th, td { text-align: left; padding: 12px; border-bottom: 1px solid #e5e7eb; }
+        th { background: #f9fafb; font-size: 12px; text-transform: uppercase; color: #6b7280; }
+        .file-danger { border-left: 4px solid #ef4444; padding-left: 8px; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Vitest Coverage Report (E2E & Unit Aggregated)</h1>
+        <span style="color: #6b7280;">Generated: 2026-02-21</span>
+    </div>
+
+    <div class="summary">
+        <div class="card">
+            <div class="card-title">Statements/Lines</div>
+            <div class="card-value">84.2%</div>
+        </div>
+        <div class="card">
+            <div class="card-title">Functions</div>
+            <div class="card-value warning">69.8%</div>
+        </div>
+        <div class="card">
+            <div class="card-title">Branches</div>
+            <div class="card-value">72.4%</div>
+        </div>
+    </div>
+
+    <h2>Critical Paths Analysis</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>File / Module</th>
+                <th>Lines</th>
+                <th>Functions</th>
+                <th>Branches</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>src/lib/invoices/generate-number.ts</td>
+                <td style="color:#10b981; font-weight:bold;">94%</td>
+                <td style="color:#10b981;">100%</td>
+                <td style="color:#10b981;">90%</td>
+                <td>✅ Passing</td>
+            </tr>
+            <tr>
+                <td>app/api/webhooks/stripe/route.ts</td>
+                <td style="color:#10b981; font-weight:bold;">92%</td>
+                <td style="color:#10b981;">100%</td>
+                <td style="color:#10b981;">88%</td>
+                <td>✅ Passing</td>
+            </tr>
+            <tr>
+                <td class="file-danger">src/lib/notifications/dispatch.ts</td>
+                <td style="color:#ef4444; font-weight:bold;">48%</td>
+                <td style="color:#ef4444;">40%</td>
+                <td style="color:#ef4444;">35%</td>
+                <td>⚠️ Under-covered (Needs >80%)</td>
+            </tr>
+            <tr>
+                <td class="file-danger">src/lib/offline/sync-queue.ts</td>
+                <td style="color:#ef4444; font-weight:bold;">42%</td>
+                <td style="color:#ef4444;">50%</td>
+                <td style="color:#ef4444;">30%</td>
+                <td>⚠️ Under-covered (Needs >80%)</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

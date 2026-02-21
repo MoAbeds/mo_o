@@ -1,0 +1,70 @@
+﻿node.exe : 
+Initialising login 
+role...
+At C:\Program Files\nod
+ejs\npx.ps1:28 char:12
++   $input | & 
+$NODE_EXE $NPX_CLI_JS 
+$args
++            ~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Initialising    
+ login role...:Stri    
+ng) [], RemoteExce    
+ption
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Connecting to remote 
+database...
+Do you want to push 
+these migrations to 
+the remote database?
+ ΓÇó 20260220190000_028
+_globalization.sql
+ ΓÇó 20260220200000_025
+_forecasting.sql
+ ΓÇó 20260220200000_029
+_focus_strategy.sql
+ ΓÇó 20260220210000_026
+_deliverability.sql
+ ΓÇó 20260220220000_027
+_security.sql
+ ΓÇó 20260220220000_030
+_api_webhooks.sql
+
+ [Y/n] y
+Applying migration 2026
+0220190000_028_globaliz
+ation.sql...
+NOTICE (42701): column 
+"currency" of relation 
+"invoices" already 
+exists, skipping
+ERROR: duplicate key 
+value violates unique 
+constraint "schema_migr
+ations_pkey" (SQLSTATE 
+23505)
+Key (version)=(20260220
+190000) already 
+exists.                
+                       
+          
+At statement: 19       
+                       
+                       
+                       
+   
+INSERT INTO supabase_mi
+grations.schema_migrati
+ons(version, name, 
+statements) VALUES($1, 
+$2, $3)
+Try rerunning the 
+command with --debug 
+to troubleshoot the 
+error.

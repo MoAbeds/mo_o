@@ -1,0 +1,91 @@
+﻿node.exe : 
+Initialising login 
+role...
+At C:\Program Files\nod
+ejs\npx.ps1:28 char:12
++   $input | & 
+$NODE_EXE $NPX_CLI_JS 
+$args
++            ~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Initialising    
+ login role...:Stri    
+ng) [], RemoteExce    
+ption
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Connecting to remote 
+database...
+Do you want to push 
+these migrations to 
+the remote database?
+ ΓÇó 20260220150000_019
+_search.sql
+ ΓÇó 20260220160000_020
+_client_portal.sql
+ ΓÇó 20260220170000_021
+_files.sql
+ ΓÇó 20260220180000_022
+_proposals.sql
+ ΓÇó 20260220183300_023
+_gmail.sql
+ ΓÇó 20260220190000_024
+_teams.sql
+ ΓÇó 20260220190000_028
+_globalization.sql
+ ΓÇó 20260220200000_025
+_forecasting.sql
+ ΓÇó 20260220200000_029
+_focus_strategy.sql
+ ΓÇó 20260220210000_026
+_deliverability.sql
+ ΓÇó 20260220220000_027
+_security.sql
+ ΓÇó 20260220220000_030
+_api_webhooks.sql
+
+ [Y/n] y
+Applying migration 2026
+0220150000_019_search.s
+ql...
+ERROR: relation 
+"public.notes" does 
+not exist (SQLSTATE 
+42P01)                 
+           
+At statement: 0        
+                       
+                       
+                     
+-- Migration 
+019_search.sql         
+                       
+                       
+        
+-- Setting up global 
+full-text search 
+capability using 
+PostgreSQL tsvector 
+and GIN indices
+                       
+                       
+                       
+                     
+-- 1. Add 
+search_vector columns 
+to searchable tables   
+                       
+            
+ALTER TABLE 
+public.notes ADD 
+COLUMN IF NOT EXISTS 
+search_vector tsvector 
+                 
+Try rerunning the 
+command with --debug 
+to troubleshoot the 
+error.

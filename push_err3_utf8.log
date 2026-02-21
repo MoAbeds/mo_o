@@ -1,0 +1,82 @@
+﻿node.exe : Initialising 
+login role...
+At C:\Program 
+Files\nodejs\npx.ps1:28 
+char:12
++   $input | & 
+$NODE_EXE $NPX_CLI_JS 
+$args
++            ~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~
+    + CategoryInfo      
+        : NotSpecified  
+  : (Initialising log   
+ in role...:String)     
+[], RemoteException
+    + FullyQualifiedErr 
+   orId : NativeComman  
+  dError
+ 
+Connecting to remote 
+database...
+Do you want to push 
+these migrations to the 
+remote database?
+ ΓÇó 20260220160000_020_
+client_portal.sql
+ ΓÇó 20260220170000_021_
+files.sql
+ ΓÇó 20260220180000_022_
+proposals.sql
+ ΓÇó 20260220183300_023_
+gmail.sql
+ ΓÇó 20260220190000_024_
+teams.sql
+ ΓÇó 20260220190000_028_
+globalization.sql
+ ΓÇó 20260220200000_025_
+forecasting.sql
+ ΓÇó 20260220200000_029_
+focus_strategy.sql
+ ΓÇó 20260220210000_026_
+deliverability.sql
+ ΓÇó 20260220220000_027_
+security.sql
+ ΓÇó 20260220220000_030_
+api_webhooks.sql
+
+ [Y/n] y
+Applying migration 20260
+220160000_020_client_por
+tal.sql...
+ERROR: function update_u
+pdated_at_column() does 
+not exist (SQLSTATE 
+42883)                  
+                        
+                        
+               
+At statement: 12        
+                        
+                        
+                        
+                        
+                        
+           
+-- Add updated_at 
+triggers                
+                        
+                        
+                        
+                        
+                 
+CREATE TRIGGER update_cl
+ient_portal_access_updat
+ed_at BEFORE UPDATE ON p
+ublic.client_portal_acce
+ss FOR EACH ROW EXECUTE 
+FUNCTION update_updated_
+at_column()
+Try rerunning the 
+command with --debug to 
+troubleshoot the error.

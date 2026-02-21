@@ -1,0 +1,30 @@
+﻿app/(dashboard)/settings/audit-log/page.tsx(55,33): error TS2657: JSX expressions must have one parent element.
+app/(dashboard)/settings/audit-log/page.tsx(59,62): error TS1127: Invalid character.
+app/(dashboard)/settings/audit-log/page.tsx(64,48): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+app/(dashboard)/settings/audit-log/page.tsx(64,49): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+app/(dashboard)/settings/audit-log/page.tsx(66,47): error TS17002: Expected corresponding JSX closing tag for 'div'.
+app/(dashboard)/settings/audit-log/page.tsx(68,43): error TS17002: Expected corresponding JSX closing tag for 'td'.
+app/(dashboard)/settings/audit-log/page.tsx(69,39): error TS17002: Expected corresponding JSX closing tag for 'tr'.
+app/(dashboard)/settings/audit-log/page.tsx(77,33): error TS1005: ')' expected.
+app/(dashboard)/settings/audit-log/page.tsx(77,35): error TS17002: Expected corresponding JSX closing tag for 'tbody'.
+app/(dashboard)/settings/audit-log/page.tsx(78,31): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+app/(dashboard)/settings/audit-log/page.tsx(79,23): error TS17002: Expected corresponding JSX closing tag for 'table'.
+app/(dashboard)/settings/audit-log/page.tsx(80,19): error TS17002: Expected corresponding JSX closing tag for 'div'.
+app/(dashboard)/settings/audit-log/page.tsx(83,9): error TS1005: ')' expected.
+app/(dashboard)/settings/audit-log/page.tsx(84,5): error TS1109: Expression expected.
+app/(dashboard)/settings/security/page.tsx(68,37): error TS1127: Invalid character.
+app/(dashboard)/settings/security/page.tsx(68,112): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+app/(dashboard)/settings/security/page.tsx(68,113): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+app/(dashboard)/settings/security/page.tsx(75,13): error TS1005: ')' expected.
+app/(dashboard)/settings/security/page.tsx(130,9): error TS1128: Declaration or statement expected.
+app/(dashboard)/settings/security/page.tsx(131,5): error TS1109: Expression expected.
+app/api/data/export/route.ts(75,40): error TS1127: Invalid character.
+app/api/data/export/route.ts(75,41): error TS1136: Property assignment expected.
+app/api/data/export/route.ts(83,1): error TS1160: Unterminated template literal.
+app/api/voice/parse-command/route.ts(25,24): error TS1127: Invalid character.
+app/api/voice/parse-command/route.ts(25,25): error TS1134: Variable declaration expected.
+app/api/voice/parse-command/route.ts(69,1): error TS1005: '}' expected.
+app/api/voice/parse-command/route.ts(69,1): error TS1160: Unterminated template literal.
+app/api/voice/transcribe/route.ts(31,34): error TS1127: Invalid character.
+app/api/voice/transcribe/route.ts(31,35): error TS1136: Property assignment expected.
+app/api/voice/transcribe/route.ts(50,1): error TS1160: Unterminated template literal.

@@ -1,0 +1,16 @@
+[build]
+builder = "docker"
+
+[deploy]
+sleepApplication = false
+
+[env]
+# Placeholder variables for reference
+NEXT_PUBLIC_SUPABASE_URL = "your_supabase_url"
+NEXT_PUBLIC_SUPABASE_ANON_KEY = "your_supabase_anon_key"
+NEXT_PUBLIC_APP_URL = "your_app_url"
+
+# Secret Keys
+RESEND_API_KEY = "your_resend_api_key"
+ELEVENLABS_API_KEY = "your_elevenlabs_api_key"
+HEYGEN_API_KEY = "your_heygen_api_key"
